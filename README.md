@@ -2,7 +2,7 @@
 
 [🇬🇧 English](README.md) · [🇹🇷 Türkçe](README.tr.md)
 
-A **24-day bilingual learning path** from cloud fundamentals to IAM, storage, network boundaries, audit logging, secret handling and incident response.
+A **25-day bilingual learning path** from cloud fundamentals to IAM, storage, network boundaries, audit logging, secret handling and incident response.
 
 ## Labs
 
@@ -32,12 +32,13 @@ A **24-day bilingual learning path** from cloud fundamentals to IAM, storage, ne
 | 22 | Witnessed Audit Checkpoints and Conflicting Views | [English](labs/22-witnessed-audit-checkpoints-and-conflicting-views/notes.md) · [Türkçe](labs/22-witnessed-audit-checkpoints-and-conflicting-views/notes.tr.md) | [lab.py](labs/22-witnessed-audit-checkpoints-and-conflicting-views/lab.py) |
 | 23 | Witness Membership Epochs and Checkpoint Quorum | [English](labs/23-witness-membership-epochs-and-checkpoint-quorum/notes.md) · [Türkçe](labs/23-witness-membership-epochs-and-checkpoint-quorum/notes.tr.md) | [lab.py](labs/23-witness-membership-epochs-and-checkpoint-quorum/lab.py) |
 | 24 | Witness Membership Transitions and Rollback Guards | [English](labs/24-witness-membership-transitions-and-rollback-guards/notes.md) · [Türkçe](labs/24-witness-membership-transitions-and-rollback-guards/notes.tr.md) | [lab.py](labs/24-witness-membership-transitions-and-rollback-guards/lab.py) |
+| 25 | Witness Epoch Bridges and Audit Continuity | [English](labs/25-witness-epoch-bridges-and-audit-continuity/notes.md) · [Türkçe](labs/25-witness-epoch-bridges-and-audit-continuity/notes.tr.md) | [lab.py](labs/25-witness-epoch-bridges-and-audit-continuity/lab.py) |
 
 ## How to study
 
 1. Read one day's notes, then compare the terminology in the other language.
 2. Predict the script's behavior before execution.
-3. Run `python lab.py` and inspect assertions. To check all 24 labs from the repository root, run `python test_all.py`.
+3. Run `python lab.py` and inspect assertions. To check all 25 labs from the repository root, run `python test_all.py`.
 4. Add a negative case and document limitations.
 5. Compare assumptions with official provider documentation.
 
@@ -58,7 +59,7 @@ Cloud-Security-Labs/
     │   ├── notes.md
     │   ├── notes.tr.md
     │   └── lab.py
-    └── ... (24 days total, same layout)
+    └── ... (25 days total, same layout)
 ```
 
 ## Safety
@@ -72,5 +73,5 @@ After these 15 foundational labs, continue with provider-specific AWS/Azure/GCP 
 
 ## Latest lab
 
-- **Day 24 — Witness Membership Transitions and Rollback Guards**
-- [English notes](labs/24-witness-membership-transitions-and-rollback-guards/notes.md) · [Türkçe notlar](labs/24-witness-membership-transitions-and-rollback-guards/notes.tr.md) · [Python exercise](labs/24-witness-membership-transitions-and-rollback-guards/lab.py)
+- **Day 25 — Witness Epoch Bridges and Audit Continuity**
+- [English notes](labs/25-witness-epoch-bridges-and-audit-continuity/notes.md) · [Türkçe notlar](labs/25-witness-epoch-bridges-and-audit-continuity/notes.tr.md) · [Python exercise](labs/25-witness-epoch-bridges-and-audit-continuity/lab.py)

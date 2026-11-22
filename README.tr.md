@@ -2,7 +2,7 @@
 
 [🇬🇧 English](README.md) · [🇹🇷 Türkçe](README.tr.md)
 
-Cloud Security alanını temelden öğrenmek için hazırlanmış **24 günlük iki dilli eğitim programı**. IAM, depolama, ağ, denetim logları, sır yönetimi ve olay müdahalesini ele alır.
+Cloud Security alanını temelden öğrenmek için hazırlanmış **25 günlük iki dilli eğitim programı**. IAM, depolama, ağ, denetim logları, sır yönetimi ve olay müdahalesini ele alır.
 
 ## Dersler
 
@@ -32,6 +32,7 @@ Cloud Security alanını temelden öğrenmek için hazırlanmış **24 günlük 
 | 22 | Tanıklı Checkpoint ve Çelişkili Görünümler | [Türkçe](labs/22-witnessed-audit-checkpoints-and-conflicting-views/notes.tr.md) · [English](labs/22-witnessed-audit-checkpoints-and-conflicting-views/notes.md) | [lab.py](labs/22-witnessed-audit-checkpoints-and-conflicting-views/lab.py) |
 | 23 | Tanık Üyeliği, Epoch ve Checkpoint Quorum | [Türkçe](labs/23-witness-membership-epochs-and-checkpoint-quorum/notes.tr.md) · [English](labs/23-witness-membership-epochs-and-checkpoint-quorum/notes.md) | [lab.py](labs/23-witness-membership-epochs-and-checkpoint-quorum/lab.py) |
 | 24 | Tanık Üyeliği Değişikliği ve Rollback Koruması | [Türkçe](labs/24-witness-membership-transitions-and-rollback-guards/notes.tr.md) · [English](labs/24-witness-membership-transitions-and-rollback-guards/notes.md) | [lab.py](labs/24-witness-membership-transitions-and-rollback-guards/lab.py) |
+| 25 | Audit Tanık Epoch ve Günlük Sürekliliği | [Türkçe](labs/25-witness-epoch-bridges-and-audit-continuity/notes.tr.md) · [English](labs/25-witness-epoch-bridges-and-audit-continuity/notes.md) | [lab.py](labs/25-witness-epoch-bridges-and-audit-continuity/lab.py) |
 
 ## Nasıl çalışılır?
 
@@ -58,7 +59,7 @@ Cloud-Security-Labs/
     │   ├── notes.md
     │   ├── notes.tr.md
     │   └── lab.py
-    └── ... (toplam 24 gün, aynı düzen)
+    └── ... (toplam 25 gün, aynı düzen)
 ```
 
 ## Güvenlik ve etik
@@ -67,10 +68,10 @@ Bu eğitim yalnızca zararsız yerel simülasyonlar içerir. Gerçek AWS, Azure 
 
 ## Devam yolu
 
-Bu 24 günlük temel seri tamamlandıktan sonra sağlayıcıya özel (AWS/Azure/GCP), kontrollü sandbox ve ileri seviyede policy-as-code çalışmalarına geçilebilir.
+Bu 25 günlük temel seri tamamlandıktan sonra sağlayıcıya özel (AWS/Azure/GCP), kontrollü sandbox ve ileri seviyede policy-as-code çalışmalarına geçilebilir.
 
 
 ## En yeni lab
 
-- **Gün 24 — Audit Tanık Üyeliği Değişikliği ve Rollback Koruması**
-- [Türkçe notlar](labs/24-witness-membership-transitions-and-rollback-guards/notes.tr.md) · [English notes](labs/24-witness-membership-transitions-and-rollback-guards/notes.md) · [Python uygulaması](labs/24-witness-membership-transitions-and-rollback-guards/lab.py)
+- **Gün 25 — Audit Tanık Epoch'ları Arasında Süreklilik**
+- [Türkçe notlar](labs/25-witness-epoch-bridges-and-audit-continuity/notes.tr.md) · [English notes](labs/25-witness-epoch-bridges-and-audit-continuity/notes.md) · [Python uygulaması](labs/25-witness-epoch-bridges-and-audit-continuity/lab.py)
