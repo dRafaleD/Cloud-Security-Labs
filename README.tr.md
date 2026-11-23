@@ -2,7 +2,7 @@
 
 [🇬🇧 English](README.md) · [🇹🇷 Türkçe](README.tr.md)
 
-Cloud Security alanını temelden öğrenmek için hazırlanmış **25 günlük iki dilli eğitim programı**. IAM, depolama, ağ, denetim logları, sır yönetimi ve olay müdahalesini ele alır.
+Cloud Security alanını temelden öğrenmek için hazırlanmış **26 günlük iki dilli eğitim programı**. IAM, depolama, ağ, denetim logları, sır yönetimi ve olay müdahalesini ele alır.
 
 ## Dersler
 
@@ -33,6 +33,7 @@ Cloud Security alanını temelden öğrenmek için hazırlanmış **25 günlük 
 | 23 | Tanık Üyeliği, Epoch ve Checkpoint Quorum | [Türkçe](labs/23-witness-membership-epochs-and-checkpoint-quorum/notes.tr.md) · [English](labs/23-witness-membership-epochs-and-checkpoint-quorum/notes.md) | [lab.py](labs/23-witness-membership-epochs-and-checkpoint-quorum/lab.py) |
 | 24 | Tanık Üyeliği Değişikliği ve Rollback Koruması | [Türkçe](labs/24-witness-membership-transitions-and-rollback-guards/notes.tr.md) · [English](labs/24-witness-membership-transitions-and-rollback-guards/notes.md) | [lab.py](labs/24-witness-membership-transitions-and-rollback-guards/lab.py) |
 | 25 | Audit Tanık Epoch ve Günlük Sürekliliği | [Türkçe](labs/25-witness-epoch-bridges-and-audit-continuity/notes.tr.md) · [English](labs/25-witness-epoch-bridges-and-audit-continuity/notes.md) | [lab.py](labs/25-witness-epoch-bridges-and-audit-continuity/lab.py) |
+| 26 | Audit Hash Zinciri Uzatma Doğrulaması | [Türkçe](labs/26-hash-chain-extension-proofs-across-audit-epochs/notes.tr.md) · [English](labs/26-hash-chain-extension-proofs-across-audit-epochs/notes.md) | [lab.py](labs/26-hash-chain-extension-proofs-across-audit-epochs/lab.py) |
 
 ## Nasıl çalışılır?
 
@@ -68,10 +69,10 @@ Bu eğitim yalnızca zararsız yerel simülasyonlar içerir. Gerçek AWS, Azure 
 
 ## Devam yolu
 
-Bu 25 günlük temel seri tamamlandıktan sonra sağlayıcıya özel (AWS/Azure/GCP), kontrollü sandbox ve ileri seviyede policy-as-code çalışmalarına geçilebilir.
+Bu 26 günlük temel seri tamamlandıktan sonra sağlayıcıya özel (AWS/Azure/GCP), kontrollü sandbox ve ileri seviyede policy-as-code çalışmalarına geçilebilir.
 
 
 ## En yeni lab
 
-- **Gün 25 — Audit Tanık Epoch'ları Arasında Süreklilik**
-- [Türkçe notlar](labs/25-witness-epoch-bridges-and-audit-continuity/notes.tr.md) · [English notes](labs/25-witness-epoch-bridges-and-audit-continuity/notes.md) · [Python uygulaması](labs/25-witness-epoch-bridges-and-audit-continuity/lab.py)
+- **Gün 26 — Audit Hash Zinciri Uzatma Doğrulaması**
+- [Türkçe notlar](labs/26-hash-chain-extension-proofs-across-audit-epochs/notes.tr.md) · [English notes](labs/26-hash-chain-extension-proofs-across-audit-epochs/notes.md) · [Python uygulaması](labs/26-hash-chain-extension-proofs-across-audit-epochs/lab.py)
