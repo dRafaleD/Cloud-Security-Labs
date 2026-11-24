@@ -34,6 +34,7 @@ Cloud Security alanını temelden öğrenmek için hazırlanmış **26 günlük 
 | 24 | Tanık Üyeliği Değişikliği ve Rollback Koruması | [Türkçe](labs/24-witness-membership-transitions-and-rollback-guards/notes.tr.md) · [English](labs/24-witness-membership-transitions-and-rollback-guards/notes.md) | [lab.py](labs/24-witness-membership-transitions-and-rollback-guards/lab.py) |
 | 25 | Audit Tanık Epoch ve Günlük Sürekliliği | [Türkçe](labs/25-witness-epoch-bridges-and-audit-continuity/notes.tr.md) · [English](labs/25-witness-epoch-bridges-and-audit-continuity/notes.md) | [lab.py](labs/25-witness-epoch-bridges-and-audit-continuity/lab.py) |
 | 26 | Audit Hash Zinciri Uzatma Doğrulaması | [Türkçe](labs/26-hash-chain-extension-proofs-across-audit-epochs/notes.tr.md) · [English](labs/26-hash-chain-extension-proofs-across-audit-epochs/notes.md) | [lab.py](labs/26-hash-chain-extension-proofs-across-audit-epochs/lab.py) |
+| 27 | Audit Uzantısı Kanıtları ve Çelişkili Checkpoint'ler | [Türkçe](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/notes.tr.md) · [English](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/notes.md) | [lab.py](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/lab.py) |
 
 ## Nasıl çalışılır?
 
@@ -74,5 +75,5 @@ Bu 26 günlük temel seri tamamlandıktan sonra sağlayıcıya özel (AWS/Azure/
 
 ## En yeni lab
 
-- **Gün 26 — Audit Hash Zinciri Uzatma Doğrulaması**
-- [Türkçe notlar](labs/26-hash-chain-extension-proofs-across-audit-epochs/notes.tr.md) · [English notes](labs/26-hash-chain-extension-proofs-across-audit-epochs/notes.md) · [Python uygulaması](labs/26-hash-chain-extension-proofs-across-audit-epochs/lab.py)
+- **Gün 27 — Audit Uzantısı Kanıtları ve Çelişkili Checkpoint'ler**
+- [Türkçe notlar](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/notes.tr.md) · [English notes](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/notes.md) · [Python uygulaması](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/lab.py)

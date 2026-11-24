@@ -34,6 +34,7 @@ A **26-day bilingual learning path** from cloud fundamentals to IAM, storage, ne
 | 24 | Witness Membership Transitions and Rollback Guards | [English](labs/24-witness-membership-transitions-and-rollback-guards/notes.md) · [Türkçe](labs/24-witness-membership-transitions-and-rollback-guards/notes.tr.md) | [lab.py](labs/24-witness-membership-transitions-and-rollback-guards/lab.py) |
 | 25 | Witness Epoch Bridges and Audit Continuity | [English](labs/25-witness-epoch-bridges-and-audit-continuity/notes.md) · [Türkçe](labs/25-witness-epoch-bridges-and-audit-continuity/notes.tr.md) | [lab.py](labs/25-witness-epoch-bridges-and-audit-continuity/lab.py) |
 | 26 | Hash-Chain Extension Proofs Across Audit Epochs | [English](labs/26-hash-chain-extension-proofs-across-audit-epochs/notes.md) · [Türkçe](labs/26-hash-chain-extension-proofs-across-audit-epochs/notes.tr.md) | [lab.py](labs/26-hash-chain-extension-proofs-across-audit-epochs/lab.py) |
+| 27 | Audit Suffix Corroboration and Conflicting Checkpoints | [English](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/notes.md) · [Türkçe](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/notes.tr.md) | [lab.py](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/lab.py) |
 
 ## How to study
 
@@ -74,5 +75,5 @@ After these 15 foundational labs, continue with provider-specific AWS/Azure/GCP 
 
 ## Latest lab
 
-- **Day 26 — Hash-Chain Extension Proofs Across Audit Epochs**
-- [English notes](labs/26-hash-chain-extension-proofs-across-audit-epochs/notes.md) · [Türkçe notlar](labs/26-hash-chain-extension-proofs-across-audit-epochs/notes.tr.md) · [Python exercise](labs/26-hash-chain-extension-proofs-across-audit-epochs/lab.py)
+- **Day 27 — Audit Suffix Corroboration and Conflicting Checkpoints**
+- [English notes](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/notes.md) · [Türkçe notlar](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/notes.tr.md) · [Python exercise](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/lab.py)
