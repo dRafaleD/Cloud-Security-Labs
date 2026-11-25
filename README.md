@@ -35,6 +35,7 @@ A **26-day bilingual learning path** from cloud fundamentals to IAM, storage, ne
 | 25 | Witness Epoch Bridges and Audit Continuity | [English](labs/25-witness-epoch-bridges-and-audit-continuity/notes.md) · [Türkçe](labs/25-witness-epoch-bridges-and-audit-continuity/notes.tr.md) | [lab.py](labs/25-witness-epoch-bridges-and-audit-continuity/lab.py) |
 | 26 | Hash-Chain Extension Proofs Across Audit Epochs | [English](labs/26-hash-chain-extension-proofs-across-audit-epochs/notes.md) · [Türkçe](labs/26-hash-chain-extension-proofs-across-audit-epochs/notes.tr.md) | [lab.py](labs/26-hash-chain-extension-proofs-across-audit-epochs/lab.py) |
 | 27 | Audit Suffix Corroboration and Conflicting Checkpoints | [English](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/notes.md) · [Türkçe](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/notes.tr.md) | [lab.py](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/lab.py) |
+| 28 | Practice Day: Least Privilege and Policy Evaluation | [English](labs/28-least-privilege-policy-matrix-practice/notes.md) · [Türkçe](labs/28-least-privilege-policy-matrix-practice/notes.tr.md) | [lab.py](labs/28-least-privilege-policy-matrix-practice/lab.py) |
 
 ## How to study
 
@@ -75,5 +76,5 @@ After these 15 foundational labs, continue with provider-specific AWS/Azure/GCP 
 
 ## Latest lab
 
-- **Day 27 — Audit Suffix Corroboration and Conflicting Checkpoints**
-- [English notes](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/notes.md) · [Türkçe notlar](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/notes.tr.md) · [Python exercise](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/lab.py)
+- **Day 28 — Practice Day: Least Privilege and Policy Evaluation**
+- [English notes](labs/28-least-privilege-policy-matrix-practice/notes.md) · [Türkçe notlar](labs/28-least-privilege-policy-matrix-practice/notes.tr.md) · [Python exercise](labs/28-least-privilege-policy-matrix-practice/lab.py)
