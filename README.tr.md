@@ -37,6 +37,7 @@ Cloud Security alanını temelden öğrenmek için hazırlanmış **26 günlük 
 | 27 | Audit Uzantısı Kanıtları ve Çelişkili Checkpoint'ler | [Türkçe](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/notes.tr.md) · [English](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/notes.md) | [lab.py](labs/27-audit-suffix-corroboration-and-conflicting-checkpoints/lab.py) |
 | 28 | Uygulama Günü: En Az Yetki ve Politika Değerlendirme | [Türkçe](labs/28-least-privilege-policy-matrix-practice/notes.tr.md) · [English](labs/28-least-privilege-policy-matrix-practice/notes.md) | [lab.py](labs/28-least-privilege-policy-matrix-practice/lab.py) |
 | 29 | Politika Değişiklik Etkisi ve Yetki Farkları | [Türkçe](labs/29-policy-change-impact-and-permission-diffs/notes.tr.md) · [English](labs/29-policy-change-impact-and-permission-diffs/notes.md) | [lab.py](labs/29-policy-change-impact-and-permission-diffs/lab.py) |
+| 30 | Politika İncelemesi ve Gerekli Erişim Regresyonları | [Türkçe](labs/30-policy-review-and-required-access-regressions/notes.tr.md) · [English](labs/30-policy-review-and-required-access-regressions/notes.md) | [lab.py](labs/30-policy-review-and-required-access-regressions/lab.py) |
 
 ## Nasıl çalışılır?
 
@@ -77,5 +78,5 @@ Bu 26 günlük temel seri tamamlandıktan sonra sağlayıcıya özel (AWS/Azure/
 
 ## En yeni lab
 
-- **Gün 29 — Politika Değişiklik Etkisi ve Yetki Farkları**
-- [Türkçe notlar](labs/29-policy-change-impact-and-permission-diffs/notes.tr.md) · [English notes](labs/29-policy-change-impact-and-permission-diffs/notes.md) · [Python uygulaması](labs/29-policy-change-impact-and-permission-diffs/lab.py)
+- **Gün 30 — Politika İncelemesi ve Gerekli Erişim Regresyonları**
+- [Türkçe notlar](labs/30-policy-review-and-required-access-regressions/notes.tr.md) · [English notes](labs/30-policy-review-and-required-access-regressions/notes.md) · [Python uygulaması](labs/30-policy-review-and-required-access-regressions/lab.py)
