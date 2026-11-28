@@ -39,6 +39,7 @@ Cloud Security alanını temelden öğrenmek için hazırlanmış **26 günlük 
 | 29 | Politika Değişiklik Etkisi ve Yetki Farkları | [Türkçe](labs/29-policy-change-impact-and-permission-diffs/notes.tr.md) · [English](labs/29-policy-change-impact-and-permission-diffs/notes.md) | [lab.py](labs/29-policy-change-impact-and-permission-diffs/lab.py) |
 | 30 | Politika İncelemesi ve Gerekli Erişim Regresyonları | [Türkçe](labs/30-policy-review-and-required-access-regressions/notes.tr.md) · [English](labs/30-policy-review-and-required-access-regressions/notes.md) | [lab.py](labs/30-policy-review-and-required-access-regressions/lab.py) |
 | 31 | Kaynak Kapsamı ve Yetki Politikası İncelemesi | [Türkçe](labs/31-resource-scope-policy-review/notes.tr.md) · [English](labs/31-resource-scope-policy-review/notes.md) | [lab.py](labs/31-resource-scope-policy-review/lab.py) |
+| 32 | Ortam Kapsamına Göre Yetki İncelemesi | [Türkçe](labs/32-environment-scoped-permission-review/notes.tr.md) · [English](labs/32-environment-scoped-permission-review/notes.md) | [lab.py](labs/32-environment-scoped-permission-review/lab.py) |
 
 ## Nasıl çalışılır?
 
@@ -79,5 +80,5 @@ Bu 26 günlük temel seri tamamlandıktan sonra sağlayıcıya özel (AWS/Azure/
 
 ## En yeni lab
 
-- **Gün 31 — Kaynak Kapsamı ve Yetki Politikası İncelemesi**
-- [Türkçe notlar](labs/31-resource-scope-policy-review/notes.tr.md) · [English notes](labs/31-resource-scope-policy-review/notes.md) · [Python uygulaması](labs/31-resource-scope-policy-review/lab.py)
+- **Gün 32 — Ortam Kapsamına Göre Yetki İncelemesi**
+- [Türkçe notlar](labs/32-environment-scoped-permission-review/notes.tr.md) · [English notes](labs/32-environment-scoped-permission-review/notes.md) · [Python uygulaması](labs/32-environment-scoped-permission-review/lab.py)

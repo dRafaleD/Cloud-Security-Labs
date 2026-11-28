@@ -39,6 +39,7 @@ A **26-day bilingual learning path** from cloud fundamentals to IAM, storage, ne
 | 29 | Policy Change Impact and Permission Diffs | [English](labs/29-policy-change-impact-and-permission-diffs/notes.md) · [Türkçe](labs/29-policy-change-impact-and-permission-diffs/notes.tr.md) | [lab.py](labs/29-policy-change-impact-and-permission-diffs/lab.py) |
 | 30 | Policy Review and Required Access Regressions | [English](labs/30-policy-review-and-required-access-regressions/notes.md) · [Türkçe](labs/30-policy-review-and-required-access-regressions/notes.tr.md) | [lab.py](labs/30-policy-review-and-required-access-regressions/lab.py) |
 | 31 | Resource-Scope Policy Review | [English](labs/31-resource-scope-policy-review/notes.md) · [Türkçe](labs/31-resource-scope-policy-review/notes.tr.md) | [lab.py](labs/31-resource-scope-policy-review/lab.py) |
+| 32 | Environment-Scoped Permission Review | [English](labs/32-environment-scoped-permission-review/notes.md) · [Türkçe](labs/32-environment-scoped-permission-review/notes.tr.md) | [lab.py](labs/32-environment-scoped-permission-review/lab.py) |
 
 ## How to study
 
@@ -79,5 +80,5 @@ After these 15 foundational labs, continue with provider-specific AWS/Azure/GCP 
 
 ## Latest lab
 
-- **Day 31 — Resource-Scope Policy Review**
-- [English notes](labs/31-resource-scope-policy-review/notes.md) · [Türkçe notlar](labs/31-resource-scope-policy-review/notes.tr.md) · [Python exercise](labs/31-resource-scope-policy-review/lab.py)
+- **Day 32 — Environment-Scoped Permission Review**
+- [English notes](labs/32-environment-scoped-permission-review/notes.md) · [Türkçe notlar](labs/32-environment-scoped-permission-review/notes.tr.md) · [Python exercise](labs/32-environment-scoped-permission-review/lab.py)
