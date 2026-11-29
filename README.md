@@ -40,6 +40,7 @@ A **26-day bilingual learning path** from cloud fundamentals to IAM, storage, ne
 | 30 | Policy Review and Required Access Regressions | [English](labs/30-policy-review-and-required-access-regressions/notes.md) · [Türkçe](labs/30-policy-review-and-required-access-regressions/notes.tr.md) | [lab.py](labs/30-policy-review-and-required-access-regressions/lab.py) |
 | 31 | Resource-Scope Policy Review | [English](labs/31-resource-scope-policy-review/notes.md) · [Türkçe](labs/31-resource-scope-policy-review/notes.tr.md) | [lab.py](labs/31-resource-scope-policy-review/lab.py) |
 | 32 | Environment-Scoped Permission Review | [English](labs/32-environment-scoped-permission-review/notes.md) · [Türkçe](labs/32-environment-scoped-permission-review/notes.tr.md) | [lab.py](labs/32-environment-scoped-permission-review/lab.py) |
+| 33 | Policy Deny Precedence and Scope | [English](labs/33-policy-deny-precedence-and-scope/notes.md) · [Türkçe](labs/33-policy-deny-precedence-and-scope/notes.tr.md) | [lab.py](labs/33-policy-deny-precedence-and-scope/lab.py) |
 
 ## How to study
 
@@ -77,8 +78,7 @@ All examples are safe local simulations. They do not scan or change real AWS, Az
 
 After these 15 foundational labs, continue with provider-specific AWS/Azure/GCP sandbox exercises, policy-as-code and advanced incident response.
 
-
 ## Latest lab
 
-- **Day 32 — Environment-Scoped Permission Review**
-- [English notes](labs/32-environment-scoped-permission-review/notes.md) · [Türkçe notlar](labs/32-environment-scoped-permission-review/notes.tr.md) · [Python exercise](labs/32-environment-scoped-permission-review/lab.py)
+- **Day 33 — Policy Deny Precedence and Scope**
+- [English notes](labs/33-policy-deny-precedence-and-scope/notes.md) · [Türkçe notlar](labs/33-policy-deny-precedence-and-scope/notes.tr.md) · [Exercise](labs/33-policy-deny-precedence-and-scope/lab.py)
