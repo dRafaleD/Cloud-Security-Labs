@@ -40,6 +40,7 @@ Cloud Security alanını temelden öğrenmek için hazırlanmış **26 günlük 
 | 30 | Politika İncelemesi ve Gerekli Erişim Regresyonları | [Türkçe](labs/30-policy-review-and-required-access-regressions/notes.tr.md) · [English](labs/30-policy-review-and-required-access-regressions/notes.md) | [lab.py](labs/30-policy-review-and-required-access-regressions/lab.py) |
 | 31 | Kaynak Kapsamı ve Yetki Politikası İncelemesi | [Türkçe](labs/31-resource-scope-policy-review/notes.tr.md) · [English](labs/31-resource-scope-policy-review/notes.md) | [lab.py](labs/31-resource-scope-policy-review/lab.py) |
 | 32 | Ortam Kapsamına Göre Yetki İncelemesi | [Türkçe](labs/32-environment-scoped-permission-review/notes.tr.md) · [English](labs/32-environment-scoped-permission-review/notes.md) | [lab.py](labs/32-environment-scoped-permission-review/lab.py) |
+| 33 | Politika Deny Önceliği ve Kapsamı | [Türkçe](labs/33-policy-deny-precedence-and-scope/notes.tr.md) · [English](labs/33-policy-deny-precedence-and-scope/notes.md) | [lab.py](labs/33-policy-deny-precedence-and-scope/lab.py) |
 
 ## Nasıl çalışılır?
 
@@ -77,8 +78,7 @@ Bu eğitim yalnızca zararsız yerel simülasyonlar içerir. Gerçek AWS, Azure 
 
 Bu 26 günlük temel seri tamamlandıktan sonra sağlayıcıya özel (AWS/Azure/GCP), kontrollü sandbox ve ileri seviyede policy-as-code çalışmalarına geçilebilir.
 
-
 ## En yeni lab
 
-- **Gün 32 — Ortam Kapsamına Göre Yetki İncelemesi**
-- [Türkçe notlar](labs/32-environment-scoped-permission-review/notes.tr.md) · [English notes](labs/32-environment-scoped-permission-review/notes.md) · [Python uygulaması](labs/32-environment-scoped-permission-review/lab.py)
+- **Gün 33 — Politika Deny Önceliği ve Kapsamı**
+- [Türkçe notlar](labs/33-policy-deny-precedence-and-scope/notes.tr.md) · [English notes](labs/33-policy-deny-precedence-and-scope/notes.md) · [Uygulama](labs/33-policy-deny-precedence-and-scope/lab.py)
