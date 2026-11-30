@@ -41,12 +41,13 @@ A **26-day bilingual learning path** from cloud fundamentals to IAM, storage, ne
 | 31 | Resource-Scope Policy Review | [English](labs/31-resource-scope-policy-review/notes.md) · [Türkçe](labs/31-resource-scope-policy-review/notes.tr.md) | [lab.py](labs/31-resource-scope-policy-review/lab.py) |
 | 32 | Environment-Scoped Permission Review | [English](labs/32-environment-scoped-permission-review/notes.md) · [Türkçe](labs/32-environment-scoped-permission-review/notes.tr.md) | [lab.py](labs/32-environment-scoped-permission-review/lab.py) |
 | 33 | Policy Deny Precedence and Scope | [English](labs/33-policy-deny-precedence-and-scope/notes.md) · [Türkçe](labs/33-policy-deny-precedence-and-scope/notes.tr.md) | [lab.py](labs/33-policy-deny-precedence-and-scope/lab.py) |
+| 34 | Deny Precedence Policy Regression Matrix | [English](labs/34-deny-precedence-policy-regression-matrix/notes.md) · [Türkçe](labs/34-deny-precedence-policy-regression-matrix/notes.tr.md) | [lab.py](labs/34-deny-precedence-policy-regression-matrix/lab.py) |
 
 ## How to study
 
 1. Read one day's notes, then compare the terminology in the other language.
 2. Predict the script's behavior before execution.
-3. Run `python lab.py` and inspect assertions. To check all 26 labs from the repository root, run `python test_all.py`.
+3. Run `python lab.py` and inspect assertions. To check all 34 labs from the repository root, run `python test_all.py`.
 4. Add a negative case and document limitations.
 5. Compare assumptions with official provider documentation.
 
@@ -67,7 +68,7 @@ Cloud-Security-Labs/
     │   ├── notes.md
     │   ├── notes.tr.md
     │   └── lab.py
-    └── ... (25 days total, same layout)
+    └── ... (34 days total, same layout)
 ```
 
 ## Safety
@@ -80,5 +81,5 @@ After these 15 foundational labs, continue with provider-specific AWS/Azure/GCP 
 
 ## Latest lab
 
-- **Day 33 — Policy Deny Precedence and Scope**
-- [English notes](labs/33-policy-deny-precedence-and-scope/notes.md) · [Türkçe notlar](labs/33-policy-deny-precedence-and-scope/notes.tr.md) · [Exercise](labs/33-policy-deny-precedence-and-scope/lab.py)
+- **Day 34 — Deny Precedence Policy Regression Matrix**
+- [English notes](labs/34-deny-precedence-policy-regression-matrix/notes.md) · [Türkçe notlar](labs/34-deny-precedence-policy-regression-matrix/notes.tr.md) · [Exercise](labs/34-deny-precedence-policy-regression-matrix/lab.py) · [Regression tests](labs/34-deny-precedence-policy-regression-matrix/test_lab.py)
