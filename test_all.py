@@ -5,8 +5,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 labs = sorted((ROOT / "labs").glob("*/lab.py"))
-if len(labs) != 35:
-    raise SystemExit(f"Expected 35 lab.py scripts, found {len(labs)}")
+if len(labs) != 36:
+    raise SystemExit(f"Expected 36 lab.py scripts, found {len(labs)}")
 failed = []
 for lab in labs:
     try:
@@ -27,4 +27,9 @@ new_lab = ROOT / "labs" / "35-policy-change-permission-diff"
 subprocess.run([sys.executable, "-m", "unittest", "-v", "test_lab.py"],
                cwd=new_lab, timeout=15, check=True)
 
-print("35/35 offline smoke checks passed.")
+# Check day 36's regression suite as well as the previous smoke checks.
+latest_lab = ROOT / "labs" / "36-scoped-permission-change-review"
+subprocess.run([sys.executable, "-m", "unittest", "-v", "test_lab.py"],
+               cwd=latest_lab, timeout=15, check=True)
+
+print("36/36 offline smoke checks passed.")
