@@ -43,6 +43,7 @@ A **26-day bilingual learning path** from cloud fundamentals to IAM, storage, ne
 | 33 | Policy Deny Precedence and Scope | [English](labs/33-policy-deny-precedence-and-scope/notes.md) · [Türkçe](labs/33-policy-deny-precedence-and-scope/notes.tr.md) | [lab.py](labs/33-policy-deny-precedence-and-scope/lab.py) |
 | 34 | Deny Precedence Policy Regression Matrix | [English](labs/34-deny-precedence-policy-regression-matrix/notes.md) · [Türkçe](labs/34-deny-precedence-policy-regression-matrix/notes.tr.md) | [lab.py](labs/34-deny-precedence-policy-regression-matrix/lab.py) |
 | 35 | Policy Change Permission Diff | [English](labs/35-policy-change-permission-diff/notes.md) · [Türkçe](labs/35-policy-change-permission-diff/notes.tr.md) | [lab.py](labs/35-policy-change-permission-diff/lab.py) |
+| 36 | Scoped Permission Change Review | [English](labs/36-scoped-permission-change-review/notes.md) · [Türkçe](labs/36-scoped-permission-change-review/notes.tr.md) | [lab.py](labs/36-scoped-permission-change-review/lab.py) |
 
 ## How to study
 
@@ -82,5 +83,5 @@ After these 15 foundational labs, continue with provider-specific AWS/Azure/GCP 
 
 ## Latest lab
 
-- **Day 35 — Policy Change Permission Diff**
-- [English notes](labs/35-policy-change-permission-diff/notes.md) · [Türkçe notlar](labs/35-policy-change-permission-diff/notes.tr.md) · [Exercise](labs/35-policy-change-permission-diff/lab.py) · [Regression tests](labs/35-policy-change-permission-diff/test_lab.py)
+- **Day 36 — Scoped Permission Change Review**
+- [English notes](labs/36-scoped-permission-change-review/notes.md) · [Türkçe notlar](labs/36-scoped-permission-change-review/notes.tr.md) · [Exercise](labs/36-scoped-permission-change-review/lab.py) · [Regression tests](labs/36-scoped-permission-change-review/test_lab.py)
