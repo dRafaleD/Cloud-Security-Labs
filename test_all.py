@@ -5,8 +5,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 labs = sorted((ROOT / "labs").glob("*/lab.py"))
-if len(labs) != 36:
-    raise SystemExit(f"Expected 36 lab.py scripts, found {len(labs)}")
+if len(labs) != 38:
+    raise SystemExit(f"Expected 38 lab.py scripts, found {len(labs)}")
 failed = []
 for lab in labs:
     try:
@@ -32,4 +32,4 @@ latest_lab = ROOT / "labs" / "36-scoped-permission-change-review"
 subprocess.run([sys.executable, "-m", "unittest", "-v", "test_lab.py"],
                cwd=latest_lab, timeout=15, check=True)
 
-print("36/36 offline smoke checks passed.")
+print("38/38 offline smoke checks passed.")
