@@ -44,6 +44,8 @@ Cloud Security alanını temelden öğrenmek için hazırlanmış **26 günlük 
 | 34 | Deny Önceliği Politika Regresyon Matrisi | [Türkçe](labs/34-deny-precedence-policy-regression-matrix/notes.tr.md) · [English](labs/34-deny-precedence-policy-regression-matrix/notes.md) | [lab.py](labs/34-deny-precedence-policy-regression-matrix/lab.py) |
 | 35 | Politika Değişikliği Yetki Farkı | [Türkçe](labs/35-policy-change-permission-diff/notes.tr.md) · [English](labs/35-policy-change-permission-diff/notes.md) | [lab.py](labs/35-policy-change-permission-diff/lab.py) |
 | 36 | Kapsamlı Yetki Değişikliği İncelemesi | [Türkçe](labs/36-scoped-permission-change-review/notes.tr.md) · [English](labs/36-scoped-permission-change-review/notes.md) | [lab.py](labs/36-scoped-permission-change-review/lab.py) |
+| 37 | Kapsamlı yetki inceleme makbuzları | [Türkçe](labs/37-scoped-permission-review-receipts/notes.tr.md) · [English](labs/37-scoped-permission-review-receipts/notes.md) | [lab.py](labs/37-scoped-permission-review-receipts/lab.py) |
+| 38 | Politika incelemesinde sürüm bağlama | [Türkçe](labs/38-policy-review-version-binding/notes.tr.md) · [English](labs/38-policy-review-version-binding/notes.md) | [lab.py](labs/38-policy-review-version-binding/lab.py) |
 
 ## Nasıl çalışılır?
 
@@ -83,5 +85,5 @@ Bu 26 günlük temel seri tamamlandıktan sonra sağlayıcıya özel (AWS/Azure/
 
 ## En yeni lab
 
-- **Gün 36 — Kapsamlı Yetki Değişikliği İncelemesi**
-- [Türkçe notlar](labs/36-scoped-permission-change-review/notes.tr.md) · [English notes](labs/36-scoped-permission-change-review/notes.md) · [Uygulama](labs/36-scoped-permission-change-review/lab.py) · [Regresyon testleri](labs/36-scoped-permission-change-review/test_lab.py)
+- **Gün 38 — Politika incelemesinde sürüm bağlama**
+- [Türkçe notlar](labs/38-policy-review-version-binding/notes.tr.md) · [English notes](labs/38-policy-review-version-binding/notes.md) · [Uygulama ve testler](labs/38-policy-review-version-binding/lab.py)
